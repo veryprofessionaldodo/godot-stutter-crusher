@@ -1,4 +1,3 @@
-@tool
 extends Node
 
 signal updated_progress(new_progress: float)
